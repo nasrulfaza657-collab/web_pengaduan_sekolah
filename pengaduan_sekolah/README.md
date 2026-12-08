@@ -16,7 +16,7 @@ Aplikasi web pengaduan layanan sekolah dengan PHP Native dan MySQL, dibuat untuk
 |---|---|
 | Pelapor | Membuat dan memantau pengaduan miliknya |
 | Petugas | Membuat pengaduan, melihat semua, mengubah status, laporan |
-| Admin | Membuat pengaduan, CRUD data, semua laporan |
+| Admin | Membuat pengaduan, mengubah status, CRUD data, semua laporan |
 
 ## Teknologi
 PHP Native (7.4+), MySQL/MariaDB, HTML, CSS, JavaScript
@@ -33,7 +33,7 @@ Jika memakai database versi lama tanpa kolom `bukti`, jalankan `update_database.
 ## Akun Demo
 | Username | Password |
 |---|---|
-| admin | admin12345 |
+| admin | admin123 |
 | petugas | 123456 |
 | pelapor | 123456 |
 
