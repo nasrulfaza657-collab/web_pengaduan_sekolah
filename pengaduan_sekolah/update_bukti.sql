@@ -1,0 +1,1 @@
+ALTER TABLE complaints ADD bukti VARCHAR(100) NULL;

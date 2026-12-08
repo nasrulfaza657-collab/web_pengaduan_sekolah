@@ -1,0 +1,1 @@
+ALTER TABLE users ADD foto VARCHAR(100) NULL;
