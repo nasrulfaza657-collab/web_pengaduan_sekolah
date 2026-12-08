@@ -30,7 +30,7 @@ PHP Native (7.4+), MySQL/MariaDB, HTML, CSS, JavaScript
 
 Jika memakai database versi lama tanpa kolom `bukti`, jalankan `update_database.sql`.
 
-## Akun Demo
+## Akun Yang ada
 | Username | Password |
 |---|---|
 | admin | admin12345 |
